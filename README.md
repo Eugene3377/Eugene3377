@@ -1,19 +1,13 @@
 # Eugene (Eugene3377)
 
-Software Engineer (TypeScript/JavaScript) building web apps, e-commerce, and payment experiences — clean architecture, smart design, real-world impact.
+Software Engineer ❤️👨‍💻
 
 - Location: Ghana
 - Open to work: Yes
 
 ## Tech I work with
 
-**Languages & Runtime:** TypeScript, JavaScript
-
-**Frontend:** HTML5, CSS, Tailwind CSS
-
-**Backend / Data:** Firebase, MongoDB
-
-**Payments:** Paystack
+**Languages & Runtime:** Html, CSS, Htmx, React, Nextjs, TypeScript, JavaScript, flutter, React Native
 
 ## Featured projects
 
@@ -31,14 +25,5 @@ E-commerce storefront with modern UI and integrations.
 - Live: https://nadiabeads.netlify.app/
 - Stack: TypeScript, Tailwind CSS, Firebase, MongoDB, Paystack
 
-### 3) Nakpri Group Website
 
-- Repo: https://github.com/Eugene3377/Joshua
-
-## Get in touch
-
-- GitHub: https://github.com/Eugene3377
-
----
-
-> If you want, tell me your LinkedIn, email (public or not), and/or portfolio URL and I’ll add clean contact buttons and update your profile “Website” field too.
+.
