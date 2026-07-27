@@ -35,12 +35,6 @@ E-commerce storefront with modern UI and integrations.
 - Live: [nadiabeads.netlify.app](https://nadiabeads.netlify.app/)
 - Stack: TypeScript, Tailwind CSS, Firebase, MongoDB, Paystack
 
-## What I’m Focused On
-
-- Building better frontend experiences.
-- Improving my portfolio with real projects.
-- Learning more about scalable web apps and payment systems.
-- Creating work that is both technically solid and visually polished.
 
 ## Future Improvements
 
