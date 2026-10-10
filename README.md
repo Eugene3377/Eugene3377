@@ -1,45 +1,25 @@
-# Hi, I'm Eugene 👋
-## Eugene (Eugene3377)
+# Hi, I'm Eugene Bonnie 👋
 
-Software Engineer ❤️👨‍💻
+**Full Stack Engineer** 
 
-I’m a Ghana-based software engineering student and web developer who enjoys building polished, practical web apps. I like turning ideas and designs into real products, especially projects that feel clean, useful, and ready for real users.
+I build digital products by first understanding the business logic, then designing the systems that make that logic work reliably and clearly for users.
 
-- Location: Ghana
-- Open to work: Yes
+### What I focus on
+- Starting with the real problem and business logic
+- Designing clean, maintainable systems
+- Building end-to-end solutions (frontend, backend, database, and everything in between)
 
-## About Me
+### Currently
+- Open to freelance and full-time opportunities
+- Building thoughtful, purpose-driven applications
 
-- I build frontend and full-stack style web projects.
-- I enjoy UI/UX, design-to-code workflows, and rebranding existing ideas into something original.
-- I’m interested in payment integrations, scalable web apps, and practical software for real-world use.
-- I like learning by building and improving my projects over time.
+### Tech I work with
+`React` `Next.js` `TypeScript` `Node.js` `Laravel` `Flutter` `PostgreSQL` `MySQL` `Tailwind` `Figma`
 
-## Tech I Work With
+### Featured Projects
+- **[Eclipse RJ Hotel Booking](https://github.com/Eugene3377/Elipse-RJ-Hotel-booking)** — Premium hotel booking experience
+- **[Nadia Beads](https://github.com/Eugene3377/Anet-Beads_e-commerce-storefront)** — E-commerce storefront with modern UI
 
-**Languages & Runtime:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Flutter, React Native, Laravel
+---
 
-## Featured Projects
-
-### 1) Elipse RJ Hotel Booking
-Premium static hotel booking experience with search, suites, checkout, and session-based booking flow.
-
-- Repo: [Elipse-RJ-Hotel-booking](https://github.com/Eugene3377/Elipse-RJ-Hotel-booking)
-- Live: [elipse-rj-hotel-booking.netlify.app](https://elipse-rj-hotel-booking.netlify.app/)
-- Stack: HTML, Vanilla CSS, JavaScript
-
-### 2) Anet Beads — E-commerce Storefront
-E-commerce storefront with modern UI and integrations.
-
-- Repo: [Anet-Beads_e-commerce-storefront](https://github.com/Eugene3377/Anet-Beads_e-commerce-storefront)
-- Live: [nadiabeads.netlify.app](https://nadiabeads.netlify.app/)
-- Stack: TypeScript, Tailwind CSS, Firebase, MongoDB, Paystack
-
-
-## Future Improvements
-
-I’ll keep adding new projects and improving this profile over time.
-
-## Contact
-
-- GitHub: [@Eugene3377](https://github.com/Eugene3377)
+*"Understand the logic first. Design the system second. Never lose sight of what truly matters."*
